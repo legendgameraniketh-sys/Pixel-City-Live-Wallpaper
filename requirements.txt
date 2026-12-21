@@ -1,0 +1,6 @@
+moderngl==5.13.0
+pygame==2.6.1
+numpy==2.5.5
+pillow==13.0.0
+psutil==7.2.2
+pytest==9.2.0

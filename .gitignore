@@ -1,0 +1,7 @@
+.venv/
+saves/
+logs/
+screenshots/
+__pycache__/
+.pytest_cache/
+settings.json
